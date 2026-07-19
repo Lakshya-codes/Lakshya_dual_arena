@@ -1,6 +1,6 @@
-🪨✂️📄 Lakshya – Rock Paper Scissors Game
+🪨✂️📄 Laksh's – Dual Arena
 
-Lakshya_rock_paper_scissors is a fun, fast-paced, and interactive web game built using HTML, CSS, and JavaScript. It brings the classic Rock-Paper-Scissors game to life with modern design, smooth animations, and exciting sound effects to make every match more engaging.
+It is a fun, fast-paced, and interactive web game built using HTML, CSS, and JavaScript. It brings the classic Rock-Paper-Scissors game to life with modern design, smooth animations, and exciting sound effects to make every match more engaging.
 
 🎮 About the Game
 
