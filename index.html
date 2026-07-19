@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laksh's Rock Paper Scissors — Duel Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="rps.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <h1>LAKSH'S <span>DUEL ARENA</span></h1>
+  <button id="reset-btn" class="reset-btn" aria-label="Reset scores">Reset</button>
+</header>
+
+<main class="game-container">
+
+  <!-- ARENA -->
+  <section class="arena" aria-live="polite">
+    <div class="platform you">
+      <span class="platform-label">YOU</span>
+      <div class="pick-slot" id="you-slot">
+        <span class="pick-glyph" id="you-glyph">?</span>
+      </div>
+    </div>
+
+    <div class="vs-column">
+      <span class="vs-badge">VS</span>
+      <p class="center-msg" id="center-msg">Make your move</p>
+      <span class="streak" id="streak"></span>
+    </div>
+
+    <div class="platform cpu">
+      <span class="platform-label">CPU</span>
+      <div class="pick-slot" id="cpu-slot">
+        <span class="pick-glyph" id="cpu-glyph">?</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHOICES -->
+  <div id="choices" role="group" aria-label="Choose rock, paper, or scissors">
+    <button class="choice-btn" id="rock" data-choice="rock" aria-label="Rock">
+      <span class="glyph">✊</span><span class="choice-name">Rock</span>
+    </button>
+    <button class="choice-btn" id="paper" data-choice="paper" aria-label="Paper">
+      <span class="glyph">✋</span><span class="choice-name">Paper</span>
+    </button>
+    <button class="choice-btn" id="scissors" data-choice="scissors" aria-label="Scissors">
+      <span class="glyph">✌️</span><span class="choice-name">Scissors</span>
+    </button>
+  </div>
+
+  <!-- SCORES -->
+  <div id="scores">
+    <div class="score-card userscore">
+      <span class="score-num user">0</span>
+      <span class="score-label">You</span>
+    </div>
+    <div class="score-card drawscore">
+      <span class="score-num draw">0</span>
+      <span class="score-label">Draws</span>
+    </div>
+    <div class="score-card compscore">
+      <span class="score-num comp">0</span>
+      <span class="score-label">CPU</span>
+    </div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="history" id="history" aria-label="Recent rounds"></div>
+
+</main>
+
+<script src="rps.js"></script>
+
+</body>
+</html>
